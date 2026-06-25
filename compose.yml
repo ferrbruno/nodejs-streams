@@ -1,0 +1,25 @@
+services:
+  app:
+    image: node:24
+    working_dir: /app
+    command: npm start
+    environment:
+      DATABASE_HOST: db
+      DATABASE_PORT: 5432
+    volumes:
+      - .:/app
+    ports:
+      - "3000:3000"
+    depends_on:
+      - db
+
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: secret
+      POSTGRES_DB: mydb
+    expose:
+      - 5432
+    # ports:
+    #   - "5432:5432"

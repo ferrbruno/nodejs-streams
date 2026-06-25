@@ -1,0 +1,38 @@
+{
+  "name": "nodejs-streams",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx watch src/index.ts",
+    "seed:books": "tsx src/database/seed/books.ts",
+    "example:basic": "time node examples/index.js",
+    "example:sync": "time node examples/csv-sync.js",
+    "example:stream": "time node examples/csv-stream.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=24.17.0 <25.0.0"
+  },
+  "dependencies": {
+    "pg": "^8.22.0",
+    "pg-query-stream": "^4.16.0",
+    "typeorm": "^0.3.30"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@faker-js/faker": "^9.9.0",
+    "@types/node": "^26.0.0",
+    "eslint": "^9.39.4",
+    "globals": "^17.7.0",
+    "jiti": "^2.7.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.62.0"
+  }
+}
